@@ -134,3 +134,14 @@ D:\Desktop\test\GEN(A)资料包20250210\GEN(A)资料包\example\C#\GTN_Crd_Demo_
 D:\Desktop\test\GEN(A)资料包20250210\GEN(A)资料包\example\C#\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.CoreCompileInputs.cache
 D:\Desktop\test\GEN(A)资料包20250210\GEN(A)资料包\example\C#\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.exe
 D:\Desktop\test\GEN(A)资料包20250210\GEN(A)资料包\example\C#\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.pdb
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe.config
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.pdb
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.AssemblyReference.cache
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.exe.config
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Form1.resources
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Properties.Resources.resources
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.GenerateResource.cache
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.CoreCompileInputs.cache
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.exe
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.pdb

@@ -1,37 +1,37 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\",
+  "WorkspaceRootPath": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\gtscard\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|solutionrelative:gtscard\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|f:\\1zihui\\code\\zihvision\\\u56FA\u9AD8demo\\gtscardv1.0\\gtscard\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|solutionrelative:gtscard\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\gtscard\\gts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|solutionrelative:gtscard\\gts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\gtscard\\gtscardhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\gtscard\\gtscardhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|solutionrelative:gtscard\\gtscardhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\gtscard\\monitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|f:\\1zihui\\code\\zihvision\\\u56FA\u9AD8demo\\gtn_crd_demo_csharp to customer\\gtscardv1.0\\gtscard\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|solutionrelative:gtscard\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\gtscard\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|solutionrelative:gtscard\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\gtscard\\gts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|solutionrelative:gtscard\\gts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\gtscard\\monitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|solutionrelative:gtscard\\monitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\gtscard\\monitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\gtscard\\monitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|solutionrelative:gtscard\\monitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\gtscard\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\gtscard\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D8BD89B2-6947-42A9-9500-33CFF9F1BFA0}|GTSCard\\GTSCard.csproj|solutionrelative:gtscard\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\GTSCard\\bin\\x64\\Debug\\gts.dll||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\GTSCard\\bin\\x64\\Debug\\gts.dll||{177559E0-D141-11D0-92DF-00A0C9138C45}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GTSCard\\bin\\x64\\Debug\\gts.dll||{177559E0-D141-11D0-92DF-00A0C9138C45}"
     }
   ],
@@ -42,7 +42,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -60,9 +60,9 @@
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "config.cs",
-              "DocumentMoniker": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\GTSCard\\config.cs",
+              "DocumentMoniker": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\GTSCard\\config.cs",
               "RelativeDocumentMoniker": "GTSCard\\config.cs",
-              "ToolTip": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\GTSCard\\config.cs",
+              "ToolTip": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\GTSCard\\config.cs",
               "RelativeToolTip": "GTSCard\\config.cs",
               "ViewState": "AgIAAE4BAAAAAAAAAAApwFsBAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -70,11 +70,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "gts.cs",
-              "DocumentMoniker": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\GTSCard\\gts.cs",
+              "DocumentMoniker": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\GTSCard\\gts.cs",
               "RelativeDocumentMoniker": "GTSCard\\gts.cs",
-              "ToolTip": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\GTSCard\\gts.cs",
+              "ToolTip": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\GTSCard\\gts.cs",
               "RelativeToolTip": "GTSCard\\gts.cs",
               "ViewState": "AgIAACcCAAAAAAAAAAAtwDgCAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -82,11 +82,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Form1.cs",
-              "DocumentMoniker": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\GTSCard\\Form1.cs",
+              "DocumentMoniker": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\GTSCard\\Form1.cs",
               "RelativeDocumentMoniker": "GTSCard\\Form1.cs",
-              "ToolTip": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\GTSCard\\Form1.cs",
+              "ToolTip": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\GTSCard\\Form1.cs",
               "RelativeToolTip": "GTSCard\\Form1.cs",
               "ViewState": "AgIAAJACAAAAAAAAAAAiwK4CAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -97,9 +97,9 @@
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "Monitor.cs",
-              "DocumentMoniker": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\GTSCard\\Monitor.cs",
+              "DocumentMoniker": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\GTSCard\\Monitor.cs",
               "RelativeDocumentMoniker": "GTSCard\\Monitor.cs",
-              "ToolTip": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\GTSCard\\Monitor.cs",
+              "ToolTip": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\GTSCard\\Monitor.cs",
               "RelativeToolTip": "GTSCard\\Monitor.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -107,23 +107,24 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "GTSCardHelper.cs",
-              "DocumentMoniker": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\GTSCard\\GTSCardHelper.cs",
+              "DocumentMoniker": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\GTSCard\\GTSCardHelper.cs",
               "RelativeDocumentMoniker": "GTSCard\\GTSCardHelper.cs",
-              "ToolTip": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\GTSCard\\GTSCardHelper.cs",
+              "ToolTip": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\GTSCard\\GTSCardHelper.cs",
               "RelativeToolTip": "GTSCard\\GTSCardHelper.cs",
-              "ViewState": "AgIAADkAAAAAAAAAAAAqwO0AAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAjwF4AAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-20T03:12:20.164Z"
+              "WhenOpened": "2025-03-20T03:12:20.164Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "gts.dll",
-              "DocumentMoniker": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\GTSCard\\bin\\x64\\Debug\\gts.dll",
+              "DocumentMoniker": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\GTSCard\\bin\\x64\\Debug\\gts.dll",
               "RelativeDocumentMoniker": "GTSCard\\bin\\x64\\Debug\\gts.dll",
-              "ToolTip": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\GTSCard\\bin\\x64\\Debug\\gts.dll",
+              "ToolTip": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\GTSCard\\bin\\x64\\Debug\\gts.dll",
               "RelativeToolTip": "GTSCard\\bin\\x64\\Debug\\gts.dll",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001697|",
               "WhenOpened": "2025-03-20T03:12:19.891Z"
@@ -132,7 +133,7 @@
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "Monitor.cs [\u8BBE\u8BA1]",
-              "DocumentMoniker": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\GTSCard\\Monitor.cs",
+              "DocumentMoniker": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\GTSCard\\Monitor.cs",
               "RelativeDocumentMoniker": "GTSCard\\Monitor.cs",
               "ToolTip": "D:\\\u8D44\u6599\\Googol\\01-GTS\\5_\u4F8B\u7A0B\\GTSCardV1.0\\GTSCard\\Monitor.cs [\u8BBE\u8BA1]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -140,11 +141,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Form1.cs [\u8BBE\u8BA1]",
-              "DocumentMoniker": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\GTSCard\\Form1.cs",
+              "DocumentMoniker": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\GTSCard\\Form1.cs",
               "RelativeDocumentMoniker": "GTSCard\\Form1.cs",
-              "ToolTip": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTSCardV1.0\\GTSCard\\Form1.cs [\u8BBE\u8BA1]",
+              "ToolTip": "F:\\1zihui\\code\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTSCardV1.0\\GTSCard\\Form1.cs [\u8BBE\u8BA1]",
               "RelativeToolTip": "GTSCard\\Form1.cs [\u8BBE\u8BA1]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-03-20T03:12:20.16Z",

@@ -133,3 +133,17 @@ D:\资料\Googol\01-GTS\5_例程\GTSCardV1.0\GTSCard\obj\x86\Debug\GTSCard.cspro
 D:\资料\Googol\01-GTS\5_例程\GTSCardV1.0\GTSCard\obj\x86\Debug\GTSCard.csproj.Up2Date
 D:\资料\Googol\01-GTS\5_例程\GTSCardV1.0\GTSCard\obj\x86\Debug\GTSCard.exe
 D:\资料\Googol\01-GTS\5_例程\GTSCardV1.0\GTSCard\obj\x86\Debug\GTSCard.pdb
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTSCardV1.0\GTSCard\bin\Debug\GTSCard.exe.config
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTSCardV1.0\GTSCard\bin\Debug\GTSCard.exe
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTSCardV1.0\GTSCard\bin\Debug\GTSCard.pdb
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTSCardV1.0\GTSCard\obj\x86\Debug\GTSCard.csproj.AssemblyReference.cache
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTSCardV1.0\GTSCard\obj\x86\Debug\GTSCard.exe.config
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTSCardV1.0\GTSCard\obj\x86\Debug\GTSCard.Form1.resources
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTSCardV1.0\GTSCard\obj\x86\Debug\GTSCard.Monitor.resources
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTSCardV1.0\GTSCard\obj\x86\Debug\GTSCard.Properties.Resources.resources
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTSCardV1.0\GTSCard\obj\x86\Debug\HUWEI_COC_Test.ZedGraphPanel.resources
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTSCardV1.0\GTSCard\obj\x86\Debug\GTSCard.csproj.GenerateResource.cache
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTSCardV1.0\GTSCard\obj\x86\Debug\GTSCard.csproj.CoreCompileInputs.cache
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTSCardV1.0\GTSCard\obj\x86\Debug\GTSCard.csproj.Up2Date
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTSCardV1.0\GTSCard\obj\x86\Debug\GTSCard.exe
+F:\1zihui\code\zihVision\固高Demo\GTN_Crd_Demo_CSharp To Customer\GTSCardV1.0\GTSCard\obj\x86\Debug\GTSCard.pdb
