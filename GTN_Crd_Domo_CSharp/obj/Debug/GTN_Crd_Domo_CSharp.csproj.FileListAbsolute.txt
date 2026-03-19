@@ -1,0 +1,136 @@
+C:\Users\googol\Desktop\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe
+C:\Users\googol\Desktop\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.pdb
+C:\Users\googol\Desktop\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Form1.resources
+C:\Users\googol\Desktop\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Properties.Resources.resources
+C:\Users\googol\Desktop\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.GenerateResource.Cache
+C:\Users\googol\Desktop\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.exe
+C:\Users\googol\Desktop\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.pdb
+F:\个人工作目录\zhang.jw\My GTN\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.exe
+F:\个人工作目录\zhang.jw\My GTN\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.pdb
+F:\个人工作目录\zhang.jw\My GTN\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe
+F:\个人工作目录\zhang.jw\My GTN\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.pdb
+F:\个人工作目录\zhang.jw\My GTN\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Form1.resources
+F:\个人工作目录\zhang.jw\My GTN\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Properties.Resources.resources
+F:\个人工作目录\zhang.jw\My GTN\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.GenerateResource.Cache
+C:\Users\googol\Desktop\GTN\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.exe
+C:\Users\googol\Desktop\GTN\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.pdb
+C:\Users\googol\Desktop\GTN\自编例程\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.exe
+C:\Users\googol\Desktop\GTN\自编例程\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.pdb
+F:\个人工作目录\zhang.jw\GSN\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.exe
+F:\个人工作目录\zhang.jw\GSN\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.pdb
+F:\个人工作目录\zhang.jw\GSN\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe
+F:\个人工作目录\zhang.jw\GSN\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.pdb
+F:\个人工作目录\zhang.jw\GSN\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csprojResolveAssemblyReference.cache
+F:\个人工作目录\zhang.jw\GSN\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Form1.resources
+F:\个人工作目录\zhang.jw\GSN\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Properties.Resources.resources
+F:\个人工作目录\zhang.jw\GSN\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.GenerateResource.Cache
+C:\Users\googol\Desktop\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csprojResolveAssemblyReference.cache
+C:\Users\googol\Desktop\Googol\Personal\自编例程\C#\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.exe
+C:\Users\googol\Desktop\Googol\Personal\自编例程\C#\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.pdb
+C:\Users\googol\Desktop\Googol\Personal\自编例程\C#\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe
+C:\Users\googol\Desktop\Googol\Personal\自编例程\C#\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.pdb
+C:\Users\googol\Desktop\Googol\Personal\自编例程\C#\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csprojResolveAssemblyReference.cache
+C:\Users\googol\Desktop\Googol\Personal\自编例程\C#\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Form1.resources
+C:\Users\googol\Desktop\Googol\Personal\自编例程\C#\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Properties.Resources.resources
+C:\Users\googol\Desktop\Googol\Personal\自编例程\C#\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.GenerateResource.Cache
+E:\C盘资料\Desktop\Googol\Personal\自编例程\C#\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.exe
+E:\C盘资料\Desktop\Googol\Personal\自编例程\C#\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.pdb
+E:\C盘资料\Desktop\Googol\Personal\自编例程\C#\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe
+E:\C盘资料\Desktop\Googol\Personal\自编例程\C#\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.pdb
+E:\C盘资料\Desktop\Googol\Personal\自编例程\C#\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csprojResolveAssemblyReference.cache
+E:\C盘资料\Desktop\Googol\Personal\自编例程\C#\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Form1.resources
+E:\C盘资料\Desktop\Googol\Personal\自编例程\C#\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Properties.Resources.resources
+E:\C盘资料\Desktop\Googol\Personal\自编例程\C#\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.GenerateResource.Cache
+C:\Users\admin\Desktop\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.exe
+C:\Users\admin\Desktop\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.pdb
+C:\Users\admin\Desktop\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Form1.resources
+C:\Users\admin\Desktop\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Properties.Resources.resources
+C:\Users\admin\Desktop\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.GenerateResource.Cache
+C:\Users\admin\Desktop\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe
+C:\Users\admin\Desktop\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.pdb
+C:\Users\admin\Desktop\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csprojResolveAssemblyReference.cache
+C:\Users\admin\桌面\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe.config
+C:\Users\admin\桌面\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe
+C:\Users\admin\桌面\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.pdb
+C:\Users\admin\桌面\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.AssemblyReference.cache
+C:\Users\admin\桌面\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.SuggestedBindingRedirects.cache
+C:\Users\admin\桌面\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Form1.resources
+C:\Users\admin\桌面\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Properties.Resources.resources
+C:\Users\admin\桌面\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.GenerateResource.cache
+C:\Users\admin\桌面\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.CoreCompileInputs.cache
+C:\Users\admin\桌面\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.exe
+C:\Users\admin\桌面\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.pdb
+D:\工作目录\zhang.jw\zhang.jw-GEN\20230602\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe.config
+D:\工作目录\zhang.jw\zhang.jw-GEN\20230602\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.exe
+D:\工作目录\zhang.jw\zhang.jw-GEN\20230602\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.pdb
+D:\工作目录\zhang.jw\zhang.jw-GEN\20230602\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe
+D:\工作目录\zhang.jw\zhang.jw-GEN\20230602\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.pdb
+D:\工作目录\zhang.jw\zhang.jw-GEN\20230602\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Form1.resources
+D:\工作目录\zhang.jw\zhang.jw-GEN\20230602\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Properties.Resources.resources
+D:\工作目录\zhang.jw\zhang.jw-GEN\20230602\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.GenerateResource.Cache
+\\tushenghong_new\zhang.jw-GEN\20230602\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe.config
+\\tushenghong_new\zhang.jw-GEN\20230602\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe
+\\tushenghong_new\zhang.jw-GEN\20230602\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.pdb
+\\tushenghong_new\zhang.jw-GEN\20230602\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.AssemblyReference.cache
+\\tushenghong_new\zhang.jw-GEN\20230602\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.SuggestedBindingRedirects.cache
+\\tushenghong_new\zhang.jw-GEN\20230602\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Form1.resources
+\\tushenghong_new\zhang.jw-GEN\20230602\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Properties.Resources.resources
+\\tushenghong_new\zhang.jw-GEN\20230602\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.GenerateResource.cache
+\\tushenghong_new\zhang.jw-GEN\20230602\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.CoreCompileInputs.cache
+\\tushenghong_new\zhang.jw-GEN\20230602\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.exe
+\\tushenghong_new\zhang.jw-GEN\20230602\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.pdb
+D:\工作目录\zhang.jw\zhang.jw-GEN\20230602\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csprojResolveAssemblyReference.cache
+D:\Googol\GEN\GEN编写例程\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe.config
+D:\Googol\GEN\GEN编写例程\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe
+D:\Googol\GEN\GEN编写例程\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.pdb
+D:\Googol\GEN\GEN编写例程\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.AssemblyReference.cache
+D:\Googol\GEN\GEN编写例程\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.SuggestedBindingRedirects.cache
+D:\Googol\GEN\GEN编写例程\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Form1.resources
+D:\Googol\GEN\GEN编写例程\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Properties.Resources.resources
+D:\Googol\GEN\GEN编写例程\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.GenerateResource.cache
+D:\Googol\GEN\GEN编写例程\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.CoreCompileInputs.cache
+D:\Googol\GEN\GEN编写例程\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.exe
+D:\Googol\GEN\GEN编写例程\GTN_Crd_Domo_CSharp\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.pdb
+C:\Users\admin\桌面\GTN_Crd_Domo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.AssemblyReference.cache
+C:\Users\admin\桌面\GTN_Crd_Domo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.SuggestedBindingRedirects.cache
+C:\Users\admin\桌面\GTN_Crd_Domo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Form1.resources
+C:\Users\admin\桌面\GTN_Crd_Domo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Properties.Resources.resources
+C:\Users\admin\桌面\GTN_Crd_Domo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.GenerateResource.cache
+C:\Users\admin\桌面\GTN_Crd_Domo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.CoreCompileInputs.cache
+C:\Users\admin\桌面\GTN_Crd_Domo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.exe
+C:\Users\admin\桌面\GTN_Crd_Domo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.pdb
+C:\Users\admin\桌面\GTN_Crd_Domo_CSharp To Customer\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe.config
+C:\Users\admin\桌面\GTN_Crd_Domo_CSharp To Customer\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe
+C:\Users\admin\桌面\GTN_Crd_Domo_CSharp To Customer\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.pdb
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe.config
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.pdb
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.AssemblyReference.cache
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.SuggestedBindingRedirects.cache
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Form1.resources
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Properties.Resources.resources
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.GenerateResource.cache
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.CoreCompileInputs.cache
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.exe
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.pdb
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer_x86\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe.config
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer_x86\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer_x86\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.pdb
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer_x86\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.AssemblyReference.cache
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer_x86\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.SuggestedBindingRedirects.cache
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer_x86\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Form1.resources
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer_x86\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Properties.Resources.resources
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer_x86\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.GenerateResource.cache
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer_x86\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.CoreCompileInputs.cache
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer_x86\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.exe
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer_x86\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.pdb
+D:\Desktop\test\GEN(A)资料包20250210\GEN(A)资料包\example\C#\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe.config
+D:\Desktop\test\GEN(A)资料包20250210\GEN(A)资料包\example\C#\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.exe
+D:\Desktop\test\GEN(A)资料包20250210\GEN(A)资料包\example\C#\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\bin\Debug\GTN_Crd_Domo_CSharp.pdb
+D:\Desktop\test\GEN(A)资料包20250210\GEN(A)资料包\example\C#\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.AssemblyReference.cache
+D:\Desktop\test\GEN(A)资料包20250210\GEN(A)资料包\example\C#\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Form1.resources
+D:\Desktop\test\GEN(A)资料包20250210\GEN(A)资料包\example\C#\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.Properties.Resources.resources
+D:\Desktop\test\GEN(A)资料包20250210\GEN(A)资料包\example\C#\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.GenerateResource.cache
+D:\Desktop\test\GEN(A)资料包20250210\GEN(A)资料包\example\C#\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.csproj.CoreCompileInputs.cache
+D:\Desktop\test\GEN(A)资料包20250210\GEN(A)资料包\example\C#\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.exe
+D:\Desktop\test\GEN(A)资料包20250210\GEN(A)资料包\example\C#\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\Debug\GTN_Crd_Domo_CSharp.pdb

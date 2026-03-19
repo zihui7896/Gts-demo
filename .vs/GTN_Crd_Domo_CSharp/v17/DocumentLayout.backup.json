@@ -1,0 +1,157 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{12BF769B-DB81-4B38-A1D7-A4D65BA031E4}|GTN_Crd_Domo_CSharp\\GTN_Crd_Domo_CSharp.csproj|d:\\desktop\\zihvision\\\u56FA\u9AD8demo\\gtn_crd_demo_csharp to customer\\gtn_crd_domo_csharp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{12BF769B-DB81-4B38-A1D7-A4D65BA031E4}|GTN_Crd_Domo_CSharp\\GTN_Crd_Domo_CSharp.csproj|solutionrelative:gtn_crd_domo_csharp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BF769B-DB81-4B38-A1D7-A4D65BA031E4}|GTN_Crd_Domo_CSharp\\GTN_Crd_Domo_CSharp.csproj|D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\gtn_crd_domo_csharp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12BF769B-DB81-4B38-A1D7-A4D65BA031E4}|GTN_Crd_Domo_CSharp\\GTN_Crd_Domo_CSharp.csproj|solutionrelative:gtn_crd_domo_csharp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BF769B-DB81-4B38-A1D7-A4D65BA031E4}|GTN_Crd_Domo_CSharp\\GTN_Crd_Domo_CSharp.csproj|D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\gtn_crd_domo_csharp\\wdlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12BF769B-DB81-4B38-A1D7-A4D65BA031E4}|GTN_Crd_Domo_CSharp\\GTN_Crd_Domo_CSharp.csproj|solutionrelative:gtn_crd_domo_csharp\\wdlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BF769B-DB81-4B38-A1D7-A4D65BA031E4}|GTN_Crd_Domo_CSharp\\GTN_Crd_Domo_CSharp.csproj|D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\gtn_crd_domo_csharp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12BF769B-DB81-4B38-A1D7-A4D65BA031E4}|GTN_Crd_Domo_CSharp\\GTN_Crd_Domo_CSharp.csproj|solutionrelative:gtn_crd_domo_csharp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BF769B-DB81-4B38-A1D7-A4D65BA031E4}|GTN_Crd_Domo_CSharp\\GTN_Crd_Domo_CSharp.csproj|D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\gtn_crd_domo_csharp\\cgoogolmotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12BF769B-DB81-4B38-A1D7-A4D65BA031E4}|GTN_Crd_Domo_CSharp\\GTN_Crd_Domo_CSharp.csproj|solutionrelative:gtn_crd_domo_csharp\\cgoogolmotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BF769B-DB81-4B38-A1D7-A4D65BA031E4}|GTN_Crd_Domo_CSharp\\GTN_Crd_Domo_CSharp.csproj|D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\gtn_crd_domo_csharp\\lookaheadex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12BF769B-DB81-4B38-A1D7-A4D65BA031E4}|GTN_Crd_Domo_CSharp\\GTN_Crd_Domo_CSharp.csproj|solutionrelative:gtn_crd_domo_csharp\\lookaheadex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BF769B-DB81-4B38-A1D7-A4D65BA031E4}|GTN_Crd_Domo_CSharp\\GTN_Crd_Domo_CSharp.csproj|D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\gtn_crd_domo_csharp\\gtgl500.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12BF769B-DB81-4B38-A1D7-A4D65BA031E4}|GTN_Crd_Domo_CSharp\\GTN_Crd_Domo_CSharp.csproj|solutionrelative:gtn_crd_domo_csharp\\gtgl500.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BF769B-DB81-4B38-A1D7-A4D65BA031E4}|GTN_Crd_Domo_CSharp\\GTN_Crd_Domo_CSharp.csproj|D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\gtn_crd_domo_csharp\\gts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12BF769B-DB81-4B38-A1D7-A4D65BA031E4}|GTN_Crd_Domo_CSharp\\GTN_Crd_Domo_CSharp.csproj|solutionrelative:gtn_crd_domo_csharp\\gts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LookAheadEx.cs",
+              "DocumentMoniker": "D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTN_Crd_Domo_CSharp\\LookAheadEx.cs",
+              "RelativeDocumentMoniker": "GTN_Crd_Domo_CSharp\\LookAheadEx.cs",
+              "ToolTip": "D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTN_Crd_Domo_CSharp\\LookAheadEx.cs",
+              "RelativeToolTip": "GTN_Crd_Domo_CSharp\\LookAheadEx.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T07:09:44.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "gtgl500.cs",
+              "DocumentMoniker": "D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTN_Crd_Domo_CSharp\\gtgl500.cs",
+              "RelativeDocumentMoniker": "GTN_Crd_Domo_CSharp\\gtgl500.cs",
+              "ToolTip": "D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTN_Crd_Domo_CSharp\\gtgl500.cs",
+              "RelativeToolTip": "GTN_Crd_Domo_CSharp\\gtgl500.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T07:09:41.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "gts.cs",
+              "DocumentMoniker": "D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTN_Crd_Domo_CSharp\\gts.cs",
+              "RelativeDocumentMoniker": "GTN_Crd_Domo_CSharp\\gts.cs",
+              "ToolTip": "D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTN_Crd_Domo_CSharp\\gts.cs",
+              "RelativeToolTip": "GTN_Crd_Domo_CSharp\\gts.cs",
+              "ViewState": "AgIAAPkOAAAAAAAAAAAuwAkPAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T07:08:57.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTN_Crd_Domo_CSharp\\Form1.cs",
+              "RelativeDocumentMoniker": "GTN_Crd_Domo_CSharp\\Form1.cs",
+              "ToolTip": "D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTN_Crd_Domo_CSharp\\Form1.cs",
+              "RelativeToolTip": "GTN_Crd_Domo_CSharp\\Form1.cs",
+              "ViewState": "AgIAAGMEAAAAAAAAAADwv24EAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T07:08:57.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTN_Crd_Domo_CSharp\\Form1.cs",
+              "RelativeDocumentMoniker": "GTN_Crd_Domo_CSharp\\Form1.cs",
+              "ToolTip": "D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTN_Crd_Domo_CSharp\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "GTN_Crd_Domo_CSharp\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T07:08:57.821Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CGoogolMotion.cs",
+              "DocumentMoniker": "D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTN_Crd_Domo_CSharp\\CGoogolMotion.cs",
+              "RelativeDocumentMoniker": "GTN_Crd_Domo_CSharp\\CGoogolMotion.cs",
+              "ToolTip": "D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTN_Crd_Domo_CSharp\\CGoogolMotion.cs",
+              "RelativeToolTip": "GTN_Crd_Domo_CSharp\\CGoogolMotion.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T07:09:51.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTN_Crd_Domo_CSharp\\Program.cs",
+              "RelativeDocumentMoniker": "GTN_Crd_Domo_CSharp\\Program.cs",
+              "ToolTip": "D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTN_Crd_Domo_CSharp\\Program.cs",
+              "RelativeToolTip": "GTN_Crd_Domo_CSharp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T07:10:00.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WDLog.cs",
+              "DocumentMoniker": "D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTN_Crd_Domo_CSharp\\WDLog.cs",
+              "RelativeDocumentMoniker": "GTN_Crd_Domo_CSharp\\WDLog.cs",
+              "ToolTip": "D:\\Desktop\\zihVision\\\u56FA\u9AD8Demo\\GTN_Crd_Demo_CSharp To Customer\\GTN_Crd_Domo_CSharp\\WDLog.cs",
+              "RelativeToolTip": "GTN_Crd_Domo_CSharp\\WDLog.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T07:10:01.724Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+EtherCAT: Googol Technology ECAT Master driver 2.05.021.1
+EtherCAT: 1 master waiting for devices.
+EtherCAT 0: 2 slave(s) responding
+EtherCAT 0: Slave states: SAFEOP  + ERROR.
+EtherCAT 0: Scanning bus.
+EtherCAT WARNING 0-0: CoE Emergency Request received:
+Error code 0xFF50, Error register 0x10, data:
+04 00 00 00 00 
+EtherCAT ERROR 0-1: SDO upload 0xF050:00 aborted.
+EtherCAT ERROR 0-1: SDO abort message 0x06020000: "This object does not exist in the object directory".
+EtherCAT ERROR 0-1: Failed to read module profile number.
+EtherCAT 0: Bus scanning completed in 347 ms.
+EtherCAT 0: Slave states: PREOP .
+Config INFO: Start Config 2 ECAT slaves.
+EtherCAT 0: Config each slave SDO config info ...
+EtherCAT 0: Config each slave PDO sync info ...
+EtherCAT 0: Registering PDO entries...
+EtherCAT 0: Activating master...
+EtherCAT 0: Link is up.
+EtherCAT WARNING 0-0: Changed to PREOP in the meantime.
+EtherCAT WARNING 0-0: Changed to SAFEOP in the meantime.
+EtherCAT 0: All slaves are in OP mode
+EtherCAT 0: Slave states: OP .
+EtherCAT ERROR 0-1: Failed to receive AL state datagram: Datagram error.
+EtherCAT 0: Link is down.
+EtherCAT 0: 0 slave(s) responding
+EtherCAT 0: Only 0/2 slave online
+EtherCAT 0: Master in Config mode
+EtherCAT 0: Link is up.
+EtherCAT 0: 2 slave(s) responding
+EtherCAT 0: Slave states: OP .
+EtherCAT 0: Scanning bus.
+EtherCAT WARNING 0-0: CoE Emergency Request received:
+Error code 0xFF58, Error register 0x80, data:
+02 00 00 00 00 
+EtherCAT ERROR 0-1: SDO upload 0xF050:00 aborted.
+EtherCAT ERROR 0-1: SDO abort message 0x06020000: "This object does not exist in the object directory".
+EtherCAT ERROR 0-1: Failed to read module profile number.
+EtherCAT 0: Bus scanning completed in 1828 ms.
+EtherCAT 0: Slave states: PREOP .
+EtherCAT 0: All slaves are in OP mode
+EtherCAT 0: Slave states: OP .
+EtherCAT 0: 0 slave(s) responding
+EtherCAT 0: Only 0/2 slave online
+EtherCAT 0: Link is down.
+EtherCAT 0: Master in Config mode
+EtherCAT 0: Link is up.
+EtherCAT 0: 2 slave(s) responding
+EtherCAT 0: Slave states: OP .
+EtherCAT 0: Scanning bus.
+EtherCAT ERROR 0-1: SDO upload 0xF050:00 aborted.
+EtherCAT ERROR 0-1: SDO abort message 0x06020000: "This object does not exist in the object directory".
+EtherCAT ERROR 0-1: Failed to read module profile number.
+EtherCAT 0: Bus scanning completed in 1181 ms.
+EtherCAT 0: Slave states: PREOP .
+EtherCAT 0: All slaves are in OP mode
+EtherCAT 0: Slave states: OP .
+EtherCAT 0: Releasing master...
+EtherCAT 0: Released.
+EtherCAT: Master module cleaned up.
+EtherCAT: 1 master waiting for devices.
+EtherCAT 0: 2 slave(s) responding
+EtherCAT 0: Slave states: SAFEOP  + ERROR.
+EtherCAT 0: Scanning bus.
+EtherCAT ERROR 0-1: SDO upload 0xF050:00 aborted.
+EtherCAT ERROR 0-1: SDO abort message 0x06020000: "This object does not exist in the object directory".
+EtherCAT ERROR 0-1: Failed to read module profile number.
+EtherCAT 0: Bus scanning completed in 348 ms.
+EtherCAT 0: Slave states: PREOP .
+Config INFO: Start Config 2 ECAT slaves.
+EtherCAT 0: Config each slave SDO config info ...
+EtherCAT 0: Config each slave PDO sync info ...
+EtherCAT 0: Registering PDO entries...
+EtherCAT 0: Activating master...
+EtherCAT WARNING 0-0: Changed to PREOP in the meantime.
+EtherCAT WARNING 0-0: Changed to SAFEOP in the meantime.
+EtherCAT 0: All slaves are in OP mode
+EtherCAT 0: Slave states: OP .

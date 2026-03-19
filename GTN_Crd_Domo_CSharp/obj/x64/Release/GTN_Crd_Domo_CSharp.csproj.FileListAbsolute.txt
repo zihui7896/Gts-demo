@@ -1,0 +1,11 @@
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\bin\x64\Release\GTN_Crd_Domo_CSharp.exe.config
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\bin\x64\Release\GTN_Crd_Domo_CSharp.exe
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\bin\x64\Release\GTN_Crd_Domo_CSharp.pdb
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\x64\Release\GTN_Crd_Domo_CSharp.csproj.AssemblyReference.cache
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\x64\Release\GTN_Crd_Domo_CSharp.csproj.SuggestedBindingRedirects.cache
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\x64\Release\GTN_Crd_Domo_CSharp.Form1.resources
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\x64\Release\GTN_Crd_Domo_CSharp.Properties.Resources.resources
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\x64\Release\GTN_Crd_Domo_CSharp.csproj.GenerateResource.cache
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\x64\Release\GTN_Crd_Domo_CSharp.csproj.CoreCompileInputs.cache
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\x64\Release\GTN_Crd_Domo_CSharp.exe
+C:\Users\admin\桌面\GTN_Crd_Demo_CSharp To Customer\GTN_Crd_Domo_CSharp\obj\x64\Release\GTN_Crd_Domo_CSharp.pdb

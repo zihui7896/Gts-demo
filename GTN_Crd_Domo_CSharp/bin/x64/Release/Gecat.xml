@@ -1,0 +1,634 @@
+<EtherCATConfig>
+  <Config>
+    <Master AdapterIndex="0" IoUpdateFreq="4" StackDebugLevel="0">
+      <Info>
+        <Name>GOOGOL EtherCAT Master</Name>
+        <Destination>FFFFFFFFFFFF</Destination>
+        <Source>000000000000</Source>
+        <EtherType>A488</EtherType>
+      </Info>
+    </Master>
+    <Slave>
+      <Info>
+        <Name>MADLT05BF</Name>
+        <VendorId>1647</VendorId>
+        <ProductCode>1631322116</ProductCode>
+        <RevisionNo>65536</RevisionNo>
+        <SerialNo>65536</SerialNo>
+        <DevType>1</DevType>
+        <NChannel>1</NChannel>
+      </Info>
+      <ProcessData>
+        <Sm2>
+          <Type>Outputs</Type>
+          <DefaultSize>9</DefaultSize>
+          <StartAddress>5120</StartAddress>
+          <ControlByte>100</ControlByte>
+          <Enable>true</Enable>
+          <Pdo>5632</Pdo>
+        </Sm2>
+        <Sm3>
+          <Type>Inputs</Type>
+          <DefaultSize>23</DefaultSize>
+          <StartAddress>5632</StartAddress>
+          <ControlByte>32</ControlByte>
+          <Enable>true</Enable>
+          <Pdo>6656</Pdo>
+        </Sm3>
+        <RxPdo Fixed="false" Mandatory="false" Sm="2" Virtual="false">
+          <Index>#x1600</Index>
+          <Name LcId="1033">Receive PDO mapping 1</Name>
+          <Entry Fixed="false">
+            <Index>#x6040</Index>
+            <SubIndex>#x0</SubIndex>
+            <BitLen>16</BitLen>
+            <Name LcId="1033">Controlword</Name>
+            <Comment></Comment>
+            <DataType>UINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6060</Index>
+            <SubIndex>#x0</SubIndex>
+            <BitLen>8</BitLen>
+            <Name LcId="1033">Modes of operation</Name>
+            <Comment></Comment>
+            <DataType>SINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x607a</Index>
+            <SubIndex>#x0</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Target position</Name>
+            <Comment></Comment>
+            <DataType>DINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x60b8</Index>
+            <SubIndex>#x0</SubIndex>
+            <BitLen>16</BitLen>
+            <Name LcId="1033">Touch probe function</Name>
+            <Comment></Comment>
+            <DataType>UINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+        </RxPdo>
+        <TxPdo Fixed="false" Mandatory="false" Sm="3" Virtual="false">
+          <Index>#x1a00</Index>
+          <Name LcId="1033">Transmit PDO mapping 1</Name>
+          <Entry Fixed="false">
+            <Index>#x603f</Index>
+            <SubIndex>#x0</SubIndex>
+            <BitLen>16</BitLen>
+            <Name LcId="1033">Error code</Name>
+            <Comment></Comment>
+            <DataType>UINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6041</Index>
+            <SubIndex>#x0</SubIndex>
+            <BitLen>16</BitLen>
+            <Name LcId="1033">Statusword</Name>
+            <Comment></Comment>
+            <DataType>UINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6061</Index>
+            <SubIndex>#x0</SubIndex>
+            <BitLen>8</BitLen>
+            <Name LcId="1033">Modes of operation display</Name>
+            <Comment></Comment>
+            <DataType>SINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6064</Index>
+            <SubIndex>#x0</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Position actual value</Name>
+            <Comment></Comment>
+            <DataType>DINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x60b9</Index>
+            <SubIndex>#x0</SubIndex>
+            <BitLen>16</BitLen>
+            <Name LcId="1033">Touch probe status</Name>
+            <Comment></Comment>
+            <DataType>UINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x60ba</Index>
+            <SubIndex>#x0</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Touch probe pos1 pos value</Name>
+            <Comment></Comment>
+            <DataType>DINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x60f4</Index>
+            <SubIndex>#x0</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Following error actual value</Name>
+            <Comment></Comment>
+            <DataType>DINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x60fd</Index>
+            <SubIndex>#x0</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Digital inputs</Name>
+            <Comment></Comment>
+            <DataType>UDINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+        </TxPdo>
+      </ProcessData>
+      <Mailbox>
+        <Send>
+          <Start>4096</Start>
+          <Length>256</Length>
+        </Send>
+        <Recv>
+          <Start>4608</Start>
+          <Length>256</Length>
+        </Recv>
+        <Protocol>CoE</Protocol>
+        <CoE>
+          <InitCmds></InitCmds>
+        </CoE>
+      </Mailbox>
+      <DC>
+        <AssignActivate>768</AssignActivate>
+        <CycleTime0>1000000</CycleTime0>
+        <CycleTime1>1000000</CycleTime1>
+        <ShiftTime0>0</ShiftTime0>
+        <ShiftTime1>0</ShiftTime1>
+      </DC>
+    </Slave>
+    <Slave>
+      <Info>
+        <Name>EM03DE-E4</Name>
+        <VendorId>17185</VendorId>
+        <ProductCode>22020147</ProductCode>
+        <RevisionNo>386271520</RevisionNo>
+        <SerialNo>386271520</SerialNo>
+        <DevType>0</DevType>
+        <NChannel>1</NChannel>
+      </Info>
+      <ProcessData>
+        <Sm2>
+          <Type>Outputs</Type>
+          <DefaultSize>4</DefaultSize>
+          <StartAddress>6144</StartAddress>
+          <ControlByte>100</ControlByte>
+          <Enable>true</Enable>
+          <Pdo>5632</Pdo>
+        </Sm2>
+        <Sm3>
+          <Type>Inputs</Type>
+          <DefaultSize>4</DefaultSize>
+          <StartAddress>7168</StartAddress>
+          <ControlByte>32</ControlByte>
+          <Enable>true</Enable>
+          <Pdo>6656</Pdo>
+          <Pdo>6657</Pdo>
+          <Pdo>6658</Pdo>
+          <Pdo>6659</Pdo>
+          <Pdo>6660</Pdo>
+        </Sm3>
+        <RxPdo Fixed="true" Mandatory="false" Sm="2" Virtual="false">
+          <Index>#x1600</Index>
+          <Name LcId="1033">RxPDO0:OUT</Name>
+          <Entry Fixed="false">
+            <Index>#x6600</Index>
+            <SubIndex>#x1</SubIndex>
+            <BitLen>16</BitLen>
+            <Name LcId="1033">Output</Name>
+            <Comment></Comment>
+            <DataType>UINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+        </RxPdo>
+        <TxPdo Fixed="false" Mandatory="false" Sm="3" Virtual="false">
+          <Index>#x1a00</Index>
+          <Name LcId="1033">TxPDO0:EncodeVal Read</Name>
+          <Entry Fixed="false">
+            <Index>#x6100</Index>
+            <SubIndex>#x1</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Encoder0_Val</Name>
+            <Comment></Comment>
+            <DataType>DINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6100</Index>
+            <SubIndex>#x2</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Encoder1_Val</Name>
+            <Comment></Comment>
+            <DataType>DINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6100</Index>
+            <SubIndex>#x3</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Encoder2_Val</Name>
+            <Comment></Comment>
+            <DataType>DINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+        </TxPdo>
+        <TxPdo Fixed="false" Mandatory="false" Sm="3" Virtual="false">
+          <Index>#x1a01</Index>
+          <Name LcId="1033">TxPDO1:Latch0-1 Read</Name>
+          <Entry Fixed="false">
+            <Index>#x6300</Index>
+            <SubIndex>#x1</SubIndex>
+            <BitLen>8</BitLen>
+            <Name LcId="1033">HighSpeed_IN0</Name>
+            <Comment></Comment>
+            <DataType>USINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6300</Index>
+            <SubIndex>#x2</SubIndex>
+            <BitLen>8</BitLen>
+            <Name LcId="1033">Ltc0_Finished</Name>
+            <Comment></Comment>
+            <DataType>USINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6300</Index>
+            <SubIndex>#x3</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Ltc0_Encoder0Val</Name>
+            <Comment></Comment>
+            <DataType>DINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6300</Index>
+            <SubIndex>#x4</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Ltc0_Encoder1Val</Name>
+            <Comment></Comment>
+            <DataType>DINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6300</Index>
+            <SubIndex>#x5</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Ltc0_Encoder2Val</Name>
+            <Comment></Comment>
+            <DataType>DINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6301</Index>
+            <SubIndex>#x1</SubIndex>
+            <BitLen>8</BitLen>
+            <Name LcId="1033">HighSpeed_IN1</Name>
+            <Comment></Comment>
+            <DataType>USINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6301</Index>
+            <SubIndex>#x2</SubIndex>
+            <BitLen>8</BitLen>
+            <Name LcId="1033">Ltc1_Finished</Name>
+            <Comment></Comment>
+            <DataType>USINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6301</Index>
+            <SubIndex>#x3</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Ltc1_Encoder0Val</Name>
+            <Comment></Comment>
+            <DataType>DINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6301</Index>
+            <SubIndex>#x4</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Ltc1_Encoder1Val</Name>
+            <Comment></Comment>
+            <DataType>DINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6301</Index>
+            <SubIndex>#x5</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Ltc1_Encoder2Val</Name>
+            <Comment></Comment>
+            <DataType>DINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+        </TxPdo>
+        <TxPdo Fixed="false" Mandatory="false" Sm="3" Virtual="false">
+          <Index>#x1a02</Index>
+          <Name LcId="1033">TxPDO2:Latch2-3 Read</Name>
+          <Entry Fixed="false">
+            <Index>#x6302</Index>
+            <SubIndex>#x1</SubIndex>
+            <BitLen>8</BitLen>
+            <Name LcId="1033">HighSpeed_IN2</Name>
+            <Comment></Comment>
+            <DataType>USINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6302</Index>
+            <SubIndex>#x2</SubIndex>
+            <BitLen>8</BitLen>
+            <Name LcId="1033">Ltc21_Finished</Name>
+            <Comment></Comment>
+            <DataType>USINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6302</Index>
+            <SubIndex>#x3</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Ltc2_Encoder0Val</Name>
+            <Comment></Comment>
+            <DataType>DINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6302</Index>
+            <SubIndex>#x4</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Ltc2_Encoder1Val</Name>
+            <Comment></Comment>
+            <DataType>DINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6302</Index>
+            <SubIndex>#x5</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Ltc2_Encoder2Val</Name>
+            <Comment></Comment>
+            <DataType>DINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6303</Index>
+            <SubIndex>#x1</SubIndex>
+            <BitLen>8</BitLen>
+            <Name LcId="1033">HighSpeed_IN3</Name>
+            <Comment></Comment>
+            <DataType>USINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6303</Index>
+            <SubIndex>#x2</SubIndex>
+            <BitLen>8</BitLen>
+            <Name LcId="1033">Ltc3_Finished</Name>
+            <Comment></Comment>
+            <DataType>USINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6303</Index>
+            <SubIndex>#x3</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Ltc3_Encoder0Val</Name>
+            <Comment></Comment>
+            <DataType>DINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6303</Index>
+            <SubIndex>#x4</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Ltc3_Encoder1Val</Name>
+            <Comment></Comment>
+            <DataType>DINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6303</Index>
+            <SubIndex>#x5</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Ltc3_Encoder2Val</Name>
+            <Comment></Comment>
+            <DataType>DINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+        </TxPdo>
+        <TxPdo Fixed="false" Mandatory="false" Sm="3" Virtual="false">
+          <Index>#x1a03</Index>
+          <Name LcId="1033">RxPDO3:Cmp Read</Name>
+          <Entry Fixed="false">
+            <Index>#x6500</Index>
+            <SubIndex>#x1</SubIndex>
+            <BitLen>8</BitLen>
+            <Name LcId="1033">HighSpeed_ReadOut0</Name>
+            <Comment></Comment>
+            <DataType>USINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6500</Index>
+            <SubIndex>#x2</SubIndex>
+            <BitLen>16</BitLen>
+            <Name LcId="1033">Cmp0_FIFO_Exist</Name>
+            <Comment></Comment>
+            <DataType>UINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6500</Index>
+            <SubIndex>#x3</SubIndex>
+            <BitLen>16</BitLen>
+            <Name LcId="1033">Cmp0_Finished_Number</Name>
+            <Comment></Comment>
+            <DataType>UINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6500</Index>
+            <SubIndex>#x4</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Cmp0_Current_CmpData</Name>
+            <Comment></Comment>
+            <DataType>DINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6501</Index>
+            <SubIndex>#x1</SubIndex>
+            <BitLen>8</BitLen>
+            <Name LcId="1033">HighSpeed_ReadOut1</Name>
+            <Comment></Comment>
+            <DataType>USINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6501</Index>
+            <SubIndex>#x2</SubIndex>
+            <BitLen>16</BitLen>
+            <Name LcId="1033">Cmp1_FIFO_Exist</Name>
+            <Comment></Comment>
+            <DataType>UINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6501</Index>
+            <SubIndex>#x3</SubIndex>
+            <BitLen>16</BitLen>
+            <Name LcId="1033">Cmp1_Finished_Number</Name>
+            <Comment></Comment>
+            <DataType>UINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6501</Index>
+            <SubIndex>#x4</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Cmp1_Current_CmpData</Name>
+            <Comment></Comment>
+            <DataType>DINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6502</Index>
+            <SubIndex>#x1</SubIndex>
+            <BitLen>8</BitLen>
+            <Name LcId="1033">HighSpeed_ReadOut2</Name>
+            <Comment></Comment>
+            <DataType>USINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6502</Index>
+            <SubIndex>#x2</SubIndex>
+            <BitLen>16</BitLen>
+            <Name LcId="1033">Cmp2_FIFO_Exist</Name>
+            <Comment></Comment>
+            <DataType>UINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6502</Index>
+            <SubIndex>#x3</SubIndex>
+            <BitLen>16</BitLen>
+            <Name LcId="1033">Cmp2_Finished_Number</Name>
+            <Comment></Comment>
+            <DataType>UINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6502</Index>
+            <SubIndex>#x4</SubIndex>
+            <BitLen>32</BitLen>
+            <Name LcId="1033">Cmp2_Current_CmpData</Name>
+            <Comment></Comment>
+            <DataType>DINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+        </TxPdo>
+        <TxPdo Fixed="false" Mandatory="false" Sm="3" Virtual="false">
+          <Index>#x1a04</Index>
+          <Name LcId="1033">Hcmp fifo</Name>
+          <Entry Fixed="false">
+            <Index>#x6503</Index>
+            <SubIndex>#x1</SubIndex>
+            <BitLen>8</BitLen>
+            <Name LcId="1033">Hcmp buff0 en</Name>
+            <Comment></Comment>
+            <DataType>USINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6503</Index>
+            <SubIndex>#x2</SubIndex>
+            <BitLen>8</BitLen>
+            <Name LcId="1033">Hcmp buff1 en</Name>
+            <Comment></Comment>
+            <DataType>USINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6503</Index>
+            <SubIndex>#x3</SubIndex>
+            <BitLen>8</BitLen>
+            <Name LcId="1033">Hcmp buff2 en</Name>
+            <Comment></Comment>
+            <DataType>USINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6503</Index>
+            <SubIndex>#x4</SubIndex>
+            <BitLen>16</BitLen>
+            <Name LcId="1033">Hcmp buff0 space</Name>
+            <Comment></Comment>
+            <DataType>UINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6503</Index>
+            <SubIndex>#x5</SubIndex>
+            <BitLen>16</BitLen>
+            <Name LcId="1033">Hcmp buff1 space</Name>
+            <Comment></Comment>
+            <DataType>UINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+          <Entry Fixed="false">
+            <Index>#x6503</Index>
+            <SubIndex>#x6</SubIndex>
+            <BitLen>16</BitLen>
+            <Name LcId="1033">Hcmp buff2 space</Name>
+            <Comment></Comment>
+            <DataType>UINT</DataType>
+            <DefaultValue>0</DefaultValue>
+          </Entry>
+        </TxPdo>
+      </ProcessData>
+      <Mailbox>
+        <Send>
+          <Start>4096</Start>
+          <Length>128</Length>
+        </Send>
+        <Recv>
+          <Start>5120</Start>
+          <Length>128</Length>
+        </Recv>
+        <Protocol>CoE</Protocol>
+        <CoE>
+          <InitCmds></InitCmds>
+        </CoE>
+      </Mailbox>
+      <DC>
+        <AssignActivate>7</AssignActivate>
+        <CycleTime0>0</CycleTime0>
+        <CycleTime1>0</CycleTime1>
+        <ShiftTime0>0</ShiftTime0>
+        <ShiftTime1>0</ShiftTime1>
+      </DC>
+    </Slave>
+  </Config>
+</EtherCATConfig>
